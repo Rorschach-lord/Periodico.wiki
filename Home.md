@@ -1,0 +1,1 @@
+Simplemente necesitas descargar el proyecto y ejecutarlo con cualquier navegador. 
